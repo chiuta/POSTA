@@ -1,0 +1,315 @@
+{
+  "id": "posta",
+  "name": "POȘTA",
+  "tagline": "oficii poștale, cutii și lockere",
+  "singular": "Punct poștal",
+  "icon": "📮",
+  "color": "#ad1457",
+  "data": "https://chiuta.ro/vatra-date/posta/",
+  "tag": "vatra-posta",
+  "version": "0.6.0",
+  "fields": {
+    "amenity": "Tip",
+    "brand": "Marcă",
+    "operator": "Operator",
+    "opening_hours": "Program",
+    "collection_times": "Ridicare corespondență",
+    "phone": "Telefon",
+    "wheelchair": "Acces cu scaun rulant"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "post_office": "oficiu poștal",
+    "post_box": "cutie poștală",
+    "parcel_locker": "locker pentru colete"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "closed": "⛔ Închis sau defect",
+    "gone": "❓ Nu mai există"
+  },
+  "bad": [
+    "closed",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "office",
+      "tag": "amenity",
+      "value": "post_office",
+      "label": "🏤 Oficii"
+    },
+    {
+      "id": "box",
+      "tag": "amenity",
+      "value": "post_box",
+      "label": "📮 Cutii"
+    },
+    {
+      "id": "locker",
+      "tag": "amenity",
+      "value": "parcel_locker",
+      "label": "📦 Lockere"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "post offices, post boxes and parcel lockers",
+      "singular": "Postal point",
+      "fields": {
+        "amenity": "Type",
+        "brand": "Brand",
+        "operator": "Operator",
+        "opening_hours": "Hours",
+        "collection_times": "Collection times",
+        "phone": "Phone",
+        "wheelchair": "Wheelchair access"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "post_office": "post office",
+        "post_box": "post box",
+        "parcel_locker": "parcel locker"
+      },
+      "reports": {
+        "ok": "✅ Works",
+        "closed": "⛔ Closed or broken",
+        "gone": "❓ Gone"
+      },
+      "filters": {
+        "office": "🏤 Offices",
+        "box": "📮 Post boxes",
+        "locker": "📦 Lockers"
+      }
+    },
+    "hu": {
+      "tagline": "posták, postaládák és csomagautomaták",
+      "singular": "Postai pont",
+      "fields": {
+        "amenity": "Típus",
+        "brand": "Márka",
+        "operator": "Üzemeltető",
+        "opening_hours": "Nyitvatartás",
+        "collection_times": "Ürítés",
+        "phone": "Telefon",
+        "wheelchair": "Kerekesszékkel"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "post_office": "posta",
+        "post_box": "postaláda",
+        "parcel_locker": "csomagautomata"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "closed": "⛔ Zárva vagy hibás",
+        "gone": "❓ Megszűnt"
+      },
+      "filters": {
+        "office": "🏤 Posták",
+        "box": "📮 Postaládák",
+        "locker": "📦 Automaták"
+      }
+    },
+    "de": {
+      "tagline": "Postämter, Briefkästen und Paketautomaten",
+      "singular": "Poststelle",
+      "fields": {
+        "amenity": "Art",
+        "brand": "Marke",
+        "operator": "Betreiber",
+        "opening_hours": "Öffnungszeiten",
+        "collection_times": "Leerungszeiten",
+        "phone": "Telefon",
+        "wheelchair": "Rollstuhlzugang"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "post_office": "Postamt",
+        "post_box": "Briefkasten",
+        "parcel_locker": "Paketautomat"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "closed": "⛔ Geschlossen oder defekt",
+        "gone": "❓ Nicht mehr da"
+      },
+      "filters": {
+        "office": "🏤 Postämter",
+        "box": "📮 Briefkästen",
+        "locker": "📦 Automaten"
+      }
+    },
+    "fr": {
+      "tagline": "bureaux de poste, boîtes aux lettres et consignes",
+      "singular": "Point postal",
+      "fields": {
+        "amenity": "Type",
+        "brand": "Marque",
+        "operator": "Exploitant",
+        "opening_hours": "Horaires",
+        "collection_times": "Levées",
+        "phone": "Téléphone",
+        "wheelchair": "Accès fauteuil"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "post_office": "bureau de poste",
+        "post_box": "boîte aux lettres",
+        "parcel_locker": "consigne à colis"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "closed": "⛔ Fermé ou en panne",
+        "gone": "❓ N’existe plus"
+      },
+      "filters": {
+        "office": "🏤 Bureaux",
+        "box": "📮 Boîtes",
+        "locker": "📦 Consignes"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde trimit sau ridic?",
+      "lead": "Oficii poștale, cutii poștale și lockere din România, după OpenStreetMap.",
+      "cards": [
+        [
+          "📦",
+          "Pe tipuri",
+          "Filtrezi separat oficii, cutii poștale sau lockere (un tip o dată)."
+        ],
+        [
+          "⛔",
+          "Locker defect?",
+          "Raportezi dintr-o apăsare că un punct e închis, defect sau dispărut."
+        ]
+      ],
+      "faq": [
+        [
+          "Pot urmări un colet?",
+          "Nu. Folosește pagina sau aplicația firmei de curierat."
+        ],
+        [
+          "Programul e sigur?",
+          "Nu neapărat. Pentru ceva important, verifică la operator."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where to send or collect?",
+      "lead": "Post offices, post boxes and parcel lockers in Romania, per OpenStreetMap.",
+      "cards": [
+        [
+          "📦",
+          "By type",
+          "Filter offices, post boxes or lockers separately (one type at a time)."
+        ],
+        [
+          "⛔",
+          "Broken locker?",
+          "Report with one tap that a point is closed, broken or gone."
+        ]
+      ],
+      "faq": [
+        [
+          "Can I track a parcel?",
+          "No. Use the courier’s website or app."
+        ],
+        [
+          "Are the hours reliable?",
+          "Not necessarily. For anything important, check with the operator."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol adjam fel vagy vegyem át?",
+      "lead": "Romániai posták, postaládák és csomagautomaták az OpenStreetMap szerint.",
+      "cards": [
+        [
+          "📦",
+          "Típus szerint",
+          "Külön szűrő postára, ládára vagy automatára (egyszerre egy típus)."
+        ],
+        [
+          "⛔",
+          "Hibás automata?",
+          "Egy koppintással jelentheted, ha zárva, hibás vagy eltűnt."
+        ]
+      ],
+      "faq": [
+        [
+          "Követhetek csomagot?",
+          "Nem. Használd a futárcég oldalát vagy alkalmazását."
+        ],
+        [
+          "Megbízható a nyitvatartás?",
+          "Nem feltétlenül. Fontos ügyben kérdezd a szolgáltatót."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo versenden oder abholen?",
+      "lead": "Postämter, Briefkästen und Paketautomaten in Rumänien laut OpenStreetMap.",
+      "cards": [
+        [
+          "📦",
+          "Nach Typ",
+          "Ämter, Briefkästen oder Automaten einzeln filtern (ein Typ zur Zeit)."
+        ],
+        [
+          "⛔",
+          "Automat defekt?",
+          "Mit einem Tipp melden: geschlossen, defekt oder weg."
+        ]
+      ],
+      "faq": [
+        [
+          "Gibt es Sendungsverfolgung?",
+          "Nein. Website oder App des Zustellers nutzen."
+        ],
+        [
+          "Stimmen die Öffnungszeiten?",
+          "Nicht unbedingt. Bei Wichtigem beim Betreiber nachfragen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où envoyer ou retirer ?",
+      "lead": "Bureaux de poste, boîtes aux lettres et consignes à colis en Roumanie selon OpenStreetMap.",
+      "cards": [
+        [
+          "📦",
+          "Par type",
+          "Filtrez bureaux, boîtes ou consignes séparément (un type à la fois)."
+        ],
+        [
+          "⛔",
+          "Consigne en panne ?",
+          "Signalez d’un geste un point fermé, en panne ou disparu."
+        ]
+      ],
+      "faq": [
+        [
+          "Peut-on suivre un colis ?",
+          "Non. Utilisez le site ou l’application du transporteur."
+        ],
+        [
+          "Les horaires sont-ils fiables ?",
+          "Pas forcément. Pour l’important, vérifiez auprès de l’opérateur."
+        ]
+      ]
+    }
+  }
+}
