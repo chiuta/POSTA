@@ -7,7 +7,7 @@
   "color": "#ad1457",
   "data": "https://chiuta.ro/vatra-date/posta/",
   "tag": "vatra-posta",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "fields": {
     "amenity": "Tip",
     "brand": "Marcă",
