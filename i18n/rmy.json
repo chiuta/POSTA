@@ -1,0 +1,57 @@
+{
+ "tagline": "pòśtur, pòśtaqe kutǐe thaj pakètenqe dulapur",
+ "singular": "Pòśtaqo than",
+ "fields": {
+  "amenity": "Tipo",
+  "brand": "Màrka",
+  "operator": "Operatori",
+  "opening_hours": "Programo",
+  "collection_times": "Kana kiden e lila",
+  "phone": "Telefono",
+  "wheelchair": "Aresipen rotenqe skaminesa"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "closed": "⛔ Phandlo vaj phaglo",
+  "gone": "❓ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj te bićhalav vaj te lav?",
+  "lead": "Pòśtur, pòśtaqe kutǐe thaj pakètenqe dulapur ande Rumùnia, pala OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Pala tipo",
+    "Filtrisar ulavdes pòśtur, kutǐe vaj dulapur (jekh tipo jekhvar)."
+   ],
+   [
+    "⛔",
+    "Phaglo dulapo?",
+    "Phen jekhe pićimnaça kaj jekh than si phandlo, phaglo vaj maj naj."
+   ]
+  ],
+  "faq": [
+   [
+    "Śaj dikhav kaj si muro pakèto?",
+    "Na. Labăr e kurieresqi web-rig vaj aplikàcia."
+   ],
+   [
+    "Śaj paćas o programo?",
+    "Na sagda. Vaś importantne bută, puć o operatori."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "post_office": "pòśta",
+  "post_box": "pòśtaqi kutǐa",
+  "parcel_locker": "pakètenqo dulapo"
+ },
+ "filters": {
+  "office": "🏤 Pòśtur",
+  "box": "📮 Kutǐe",
+  "locker": "📦 Dulapur"
+ }
+}

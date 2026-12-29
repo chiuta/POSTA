@@ -1,0 +1,57 @@
+{
+ "tagline": "pošty, schránky a balíkomaty",
+ "singular": "Poštové miesto",
+ "fields": {
+  "amenity": "Typ",
+  "brand": "Značka",
+  "operator": "Prevádzkovateľ",
+  "opening_hours": "Otváracie hodiny",
+  "collection_times": "Časy výberu schránky",
+  "phone": "Telefón",
+  "wheelchair": "Prístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "closed": "⛔ Zatvorené alebo pokazené",
+  "gone": "❓ Už neexistuje"
+ },
+ "landing": {
+  "headline": "Kde poslať či vyzdvihnúť?",
+  "lead": "Pošty, poštové schránky a balíkomaty v Rumunsku podľa OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Podľa typu",
+    "Filtruj osobitne pošty, schránky alebo balíkomaty (vždy len jeden typ)."
+   ],
+   [
+    "⛔",
+    "Pokazený balíkomat?",
+    "Jedným ťuknutím nahlás, že miesto je zatvorené, pokazené alebo zmizlo."
+   ]
+  ],
+  "faq": [
+   [
+    "Dá sa sledovať zásielka?",
+    "Nie. Použi web alebo aplikáciu kuriéra."
+   ],
+   [
+    "Sú otváracie hodiny spoľahlivé?",
+    "Nie nevyhnutne. Ak ide o niečo dôležité, over si to u prevádzkovateľa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "post_office": "pošta",
+  "post_box": "poštová schránka",
+  "parcel_locker": "balíkomat"
+ },
+ "filters": {
+  "office": "🏤 Pošty",
+  "box": "📮 Schránky",
+  "locker": "📦 Balíkomaty"
+ }
+}

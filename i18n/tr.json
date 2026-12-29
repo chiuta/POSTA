@@ -1,0 +1,57 @@
+{
+ "tagline": "postaneler, posta kutuları ve kargo dolapları",
+ "singular": "Posta noktası",
+ "fields": {
+  "amenity": "Tür",
+  "brand": "Marka",
+  "operator": "İşletmeci",
+  "opening_hours": "Saatler",
+  "collection_times": "Toplama saatleri",
+  "phone": "Telefon",
+  "wheelchair": "Tekerlekli sandalye erişimi"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "closed": "⛔ Kapalı ya da bozuk",
+  "gone": "❓ Artık yok"
+ },
+ "landing": {
+  "headline": "Nereden gönderip teslim alırsın?",
+  "lead": "OpenStreetMap'e göre Romanya'daki postaneler, posta kutuları ve kargo dolapları.",
+  "cards": [
+   [
+    "📦",
+    "Türe göre",
+    "Postane, posta kutusu ya da dolapları ayrı ayrı filtrele (her seferinde tek tür)."
+   ],
+   [
+    "⛔",
+    "Dolap bozuk mu?",
+    "Bir noktanın kapalı, bozuk ya da yok olduğunu tek dokunuşla bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Kargomu takip edebilir miyim?",
+    "Hayır. Kargo firmasının web sitesini ya da uygulamasını kullan."
+   ],
+   [
+    "Saatler güvenilir mi?",
+    "Her zaman değil. Önemli bir iş için işletmeciden teyit et."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "post_office": "postane",
+  "post_box": "posta kutusu",
+  "parcel_locker": "kargo dolabı"
+ },
+ "filters": {
+  "office": "🏤 Postaneler",
+  "box": "📮 Posta kutuları",
+  "locker": "📦 Dolaplar"
+ }
+}

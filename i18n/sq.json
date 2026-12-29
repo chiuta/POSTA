@@ -1,0 +1,57 @@
+{
+ "tagline": "zyra postare, kuti dhe dollapë pakosh",
+ "singular": "Pikë postare",
+ "fields": {
+  "amenity": "Lloji",
+  "brand": "Marka",
+  "operator": "Operatori",
+  "opening_hours": "Orari",
+  "collection_times": "Orët e mbledhjes",
+  "phone": "Telefoni",
+  "wheelchair": "Qasje me karrocë"
+ },
+ "reports": {
+  "ok": "✅ Punon",
+  "closed": "⛔ Mbyllur ose prishur",
+  "gone": "❓ S'ekziston më"
+ },
+ "landing": {
+  "headline": "Ku të dërgoj ose të tërheq?",
+  "lead": "Zyra postare, kuti letrash dhe dollapë pakosh në Rumani, sipas OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Sipas llojit",
+    "Filtro veçmas zyrat, kutitë e letrave ose dollapët (nga një lloj)."
+   ],
+   [
+    "⛔",
+    "Dollap i prishur?",
+    "Raporto me një prekje që një pikë është mbyllur, prishur ose zhdukur."
+   ]
+  ],
+  "faq": [
+   [
+    "A mund ta gjurmoj një pako?",
+    "Jo. Përdor faqen ose aplikacionin e korrierit."
+   ],
+   [
+    "A janë oraret të sakta?",
+    "Jo domosdoshmërisht. Për diçka të rëndësishme, pyet operatorin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "post_office": "zyrë postare",
+  "post_box": "kuti letrash",
+  "parcel_locker": "dollap pakosh"
+ },
+ "filters": {
+  "office": "🏤 Zyra",
+  "box": "📮 Kuti letrash",
+  "locker": "📦 Dollapë"
+ }
+}

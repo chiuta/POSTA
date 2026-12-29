@@ -1,0 +1,57 @@
+{
+ "tagline": "poštanski uredi, sandučići i paketomati",
+ "singular": "Poštanska točka",
+ "fields": {
+  "amenity": "Vrsta",
+  "brand": "Marka",
+  "operator": "Upravitelj",
+  "opening_hours": "Radno vrijeme",
+  "collection_times": "Vrijeme pražnjenja",
+  "phone": "Telefon",
+  "wheelchair": "Pristup kolicima"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "closed": "⛔ Zatvoreno ili pokvareno",
+  "gone": "❓ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Gdje poslati ili preuzeti?",
+  "lead": "Poštanski uredi, sandučići i paketomati u Rumunjskoj prema OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Po vrsti",
+    "Zasebno filtriraj urede, sandučiće ili paketomate (jednu po jednu vrstu)."
+   ],
+   [
+    "⛔",
+    "Pokvaren paketomat?",
+    "Jednim dodirom prijavi da je točka zatvorena, pokvarena ili uklonjena."
+   ]
+  ],
+  "faq": [
+   [
+    "Mogu li pratiti paket?",
+    "Ne. Koristi web-stranicu ili aplikaciju dostavne službe."
+   ],
+   [
+    "Je li radno vrijeme pouzdano?",
+    "Ne nužno. Za sve važno provjeri kod upravitelja."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "post_office": "poštanski ured",
+  "post_box": "poštanski sandučić",
+  "parcel_locker": "paketomat"
+ },
+ "filters": {
+  "office": "🏤 Uredi",
+  "box": "📮 Sandučići",
+  "locker": "📦 Paketomati"
+ }
+}

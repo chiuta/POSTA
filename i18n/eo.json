@@ -1,0 +1,57 @@
+{
+ "tagline": "poŝtoficejoj, leterkestoj kaj pakaĵaŭtomatoj",
+ "singular": "Poŝta punkto",
+ "fields": {
+  "amenity": "Speco",
+  "brand": "Marko",
+  "operator": "Funkciiganto",
+  "opening_hours": "Horaro",
+  "collection_times": "Horoj de kolektado",
+  "phone": "Telefono",
+  "wheelchair": "Rulseĝa aliro"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "closed": "⛔ Fermita aŭ difektita",
+  "gone": "❓ Malaperis"
+ },
+ "landing": {
+  "headline": "Kie sendi aŭ ricevi?",
+  "lead": "Poŝtoficejoj, leterkestoj kaj pakaĵaŭtomatoj en Rumanio, laŭ OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Laŭ speco",
+    "Filtru aparte oficejojn, leterkestojn aŭ pakaĵaŭtomatojn (po unu speco)."
+   ],
+   [
+    "⛔",
+    "Difektita aŭtomato?",
+    "Raportu per unu tuŝo, ke punkto estas fermita, difektita aŭ malaperis."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu mi povas spuri pakaĵon?",
+    "Ne. Uzu la retejon aŭ aplikaĵon de la kuriera firmao."
+   ],
+   [
+    "Ĉu la horaroj estas fidindaj?",
+    "Ne nepre. Por io grava, kontrolu ĉe la funkciiganto."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "post_office": "poŝtoficejo",
+  "post_box": "leterkesto",
+  "parcel_locker": "pakaĵaŭtomato"
+ },
+ "filters": {
+  "office": "🏤 Oficejoj",
+  "box": "📮 Leterkestoj",
+  "locker": "📦 Aŭtomatoj"
+ }
+}

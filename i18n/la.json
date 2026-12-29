@@ -1,0 +1,57 @@
+{
+ "tagline": "officia cursualia, capsae et armaria fasciculorum",
+ "singular": "Punctum cursuale",
+ "fields": {
+  "amenity": "Genus",
+  "brand": "Nota",
+  "operator": "Curator",
+  "opening_hours": "Horae",
+  "collection_times": "Horae colligendi",
+  "phone": "Telephonum",
+  "wheelchair": "Aditus sellae rotatili"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "closed": "⛔ Clausum aut fractum",
+  "gone": "❓ Sublatum"
+ },
+ "landing": {
+  "headline": "Ubi mittam aut recipiam?",
+  "lead": "Officia cursualia, capsae epistulares et armaria fasciculorum in Romania, secundum OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Per genera",
+    "Officia, capsas aut armaria separatim cerne (unum genus simul)."
+   ],
+   [
+    "⛔",
+    "Armarium fractum?",
+    "Uno tactu nuntia punctum clausum, fractum aut sublatum esse."
+   ]
+  ],
+  "faq": [
+   [
+    "Possumne fasciculum vestigare?",
+    "Minime. Situ aut applicatione tabellarii utere."
+   ],
+   [
+    "Suntne horae certae?",
+    "Non necessario. In rebus magni momenti apud curatorem inspice."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "post_office": "officium cursuale",
+  "post_box": "capsa epistularis",
+  "parcel_locker": "armarium fasciculorum"
+ },
+ "filters": {
+  "office": "🏤 Officia",
+  "box": "📮 Capsae",
+  "locker": "📦 Armaria"
+ }
+}

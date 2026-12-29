@@ -1,0 +1,57 @@
+{
+ "tagline": "pošty, schránky a výdejní boxy",
+ "singular": "Poštovní místo",
+ "fields": {
+  "amenity": "Typ",
+  "brand": "Značka",
+  "operator": "Provozovatel",
+  "opening_hours": "Otevírací doba",
+  "collection_times": "Časy vybírání",
+  "phone": "Telefon",
+  "wheelchair": "Přístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "closed": "⛔ Zavřeno nebo rozbité",
+  "gone": "❓ Zrušeno"
+ },
+ "landing": {
+  "headline": "Kde poslat nebo vyzvednout?",
+  "lead": "Pošty, poštovní schránky a výdejní boxy v Rumunsku podle OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Podle typu",
+    "Filtrujte zvlášť pošty, schránky nebo boxy (vždy jeden typ)."
+   ],
+   [
+    "⛔",
+    "Rozbitý box?",
+    "Jedním klepnutím nahlaste, že je místo zavřené, rozbité nebo zrušené."
+   ]
+  ],
+  "faq": [
+   [
+    "Můžu sledovat zásilku?",
+    "Ne. Použijte web nebo aplikaci dopravce."
+   ],
+   [
+    "Dá se otevírací době věřit?",
+    "Ne nutně. U důležitých věcí si ji ověřte u provozovatele."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "post_office": "pošta",
+  "post_box": "poštovní schránka",
+  "parcel_locker": "výdejní box"
+ },
+ "filters": {
+  "office": "🏤 Pošty",
+  "box": "📮 Schránky",
+  "locker": "📦 Boxy"
+ }
+}

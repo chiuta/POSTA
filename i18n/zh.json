@@ -1,0 +1,57 @@
+{
+ "tagline": "邮局、邮筒和快递柜",
+ "singular": "邮政点",
+ "fields": {
+  "amenity": "类型",
+  "brand": "品牌",
+  "operator": "运营方",
+  "opening_hours": "营业时间",
+  "collection_times": "开筒时间",
+  "phone": "电话",
+  "wheelchair": "轮椅通行"
+ },
+ "reports": {
+  "ok": "✅ 正常",
+  "closed": "⛔ 关闭或故障",
+  "gone": "❓ 没了"
+ },
+ "landing": {
+  "headline": "在哪里寄件或取件？",
+  "lead": "罗马尼亚的邮局、邮筒和快递柜（依据 OpenStreetMap）。",
+  "cards": [
+   [
+    "📦",
+    "按类型",
+    "分别筛选邮局、邮筒或快递柜（一次一种）。"
+   ],
+   [
+    "⛔",
+    "快递柜坏了？",
+    "一键报告某个点关闭、故障或消失。"
+   ]
+  ],
+  "faq": [
+   [
+    "能追踪包裹吗？",
+    "不能。请用快递公司的网站或应用。"
+   ],
+   [
+    "营业时间可靠吗？",
+    "未必。重要事项请向运营方确认。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "post_office": "邮局",
+  "post_box": "邮筒",
+  "parcel_locker": "快递柜"
+ },
+ "filters": {
+  "office": "🏤 邮局",
+  "box": "📮 邮筒",
+  "locker": "📦 快递柜"
+ }
+}

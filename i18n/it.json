@@ -1,0 +1,57 @@
+{
+ "tagline": "uffici postali, cassette e locker",
+ "singular": "Punto postale",
+ "fields": {
+  "amenity": "Tipo",
+  "brand": "Marchio",
+  "operator": "Gestore",
+  "opening_hours": "Orari",
+  "collection_times": "Orari di ritiro",
+  "phone": "Telefono",
+  "wheelchair": "Accesso in carrozzina"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "closed": "⛔ Chiuso o guasto",
+  "gone": "❓ Sparito"
+ },
+ "landing": {
+  "headline": "Dove spedire o ritirare?",
+  "lead": "Uffici postali, cassette della posta e locker per pacchi in Romania, secondo OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Per tipo",
+    "Filtra separatamente uffici, cassette o locker (un tipo alla volta)."
+   ],
+   [
+    "⛔",
+    "Locker guasto?",
+    "Segnala con un tocco che un punto è chiuso, guasto o sparito."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso tracciare un pacco?",
+    "No. Usa il sito o l’app del corriere."
+   ],
+   [
+    "Gli orari sono affidabili?",
+    "Non per forza. Per cose importanti, verifica con il gestore."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "post_office": "ufficio postale",
+  "post_box": "cassetta postale",
+  "parcel_locker": "locker per pacchi"
+ },
+ "filters": {
+  "office": "🏤 Uffici",
+  "box": "📮 Cassette",
+  "locker": "📦 Locker"
+ }
+}

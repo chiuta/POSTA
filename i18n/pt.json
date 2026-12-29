@@ -1,0 +1,57 @@
+{
+ "tagline": "correios, marcos e cacifos de encomendas",
+ "singular": "Ponto postal",
+ "fields": {
+  "amenity": "Tipo",
+  "brand": "Marca",
+  "operator": "Operador",
+  "opening_hours": "Horário",
+  "collection_times": "Horas de recolha",
+  "phone": "Telefone",
+  "wheelchair": "Acesso em cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "closed": "⛔ Fechado ou avariado",
+  "gone": "❓ Já não existe"
+ },
+ "landing": {
+  "headline": "Onde enviar ou levantar?",
+  "lead": "Estações de correios, marcos e cacifos de encomendas na Roménia, segundo o OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Por tipo",
+    "Filtra estações, marcos ou cacifos em separado (um tipo de cada vez)."
+   ],
+   [
+    "⛔",
+    "Cacifo avariado?",
+    "Reporta com um toque que um ponto está fechado, avariado ou desapareceu."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso seguir uma encomenda?",
+    "Não. Usa o site ou a aplicação da transportadora."
+   ],
+   [
+    "Os horários são fiáveis?",
+    "Não necessariamente. Para algo importante, confirma com o operador."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "post_office": "estação de correios",
+  "post_box": "marco do correio",
+  "parcel_locker": "cacifo de encomendas"
+ },
+ "filters": {
+  "office": "🏤 Estações",
+  "box": "📮 Marcos",
+  "locker": "📦 Cacifos"
+ }
+}

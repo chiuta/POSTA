@@ -1,0 +1,57 @@
+{
+ "tagline": "urzędy pocztowe, skrzynki i paczkomaty",
+ "singular": "Punkt pocztowy",
+ "fields": {
+  "amenity": "Typ",
+  "brand": "Marka",
+  "operator": "Operator",
+  "opening_hours": "Godziny",
+  "collection_times": "Godziny opróżniania",
+  "phone": "Telefon",
+  "wheelchair": "Dostęp dla wózków"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "closed": "⛔ Zamknięte lub zepsute",
+  "gone": "❓ Zniknęło"
+ },
+ "landing": {
+  "headline": "Gdzie nadać lub odebrać?",
+  "lead": "Urzędy pocztowe, skrzynki na listy i automaty paczkowe w Rumunii według OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Według typu",
+    "Filtruj osobno urzędy, skrzynki lub automaty (jeden typ naraz)."
+   ],
+   [
+    "⛔",
+    "Zepsuty automat?",
+    "Zgłoś jednym dotknięciem, że punkt jest zamknięty, zepsuty lub zniknął."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy można śledzić paczkę?",
+    "Nie. Użyj strony lub aplikacji firmy kurierskiej."
+   ],
+   [
+    "Czy godziny są wiarygodne?",
+    "Niekoniecznie. W ważnych sprawach sprawdź u operatora."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "post_office": "urząd pocztowy",
+  "post_box": "skrzynka pocztowa",
+  "parcel_locker": "automat paczkowy"
+ },
+ "filters": {
+  "office": "🏤 Urzędy",
+  "box": "📮 Skrzynki",
+  "locker": "📦 Paczkomaty"
+ }
+}

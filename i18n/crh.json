@@ -1,0 +1,57 @@
+{
+ "tagline": "poçta bölükleri, qutular ve pakomatlar",
+ "singular": "Poçta noqtası",
+ "fields": {
+  "amenity": "Çeşit",
+  "brand": "Marka",
+  "operator": "İşletici",
+  "opening_hours": "İş saatları",
+  "collection_times": "Mektüp alınuv vaqtı",
+  "phone": "Telefon",
+  "wheelchair": "Tegerekli kürsünen irişim"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "closed": "⛔ Qapalı yaki bozuq",
+  "gone": "❓ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Qaydan yollayım, qaydan alayım?",
+  "lead": "Romaniyada poçta bölükleri, poçta qutuları ve pakomatlar, OpenStreetMap boyunca.",
+  "cards": [
+   [
+    "📦",
+    "Çeşit boyunca",
+    "Bölüklerni, poçta qutularını yaki pakomatlarnı ayrı süz (bir kerede bir çeşit)."
+   ],
+   [
+    "⛔",
+    "Pakomat bozuqmı?",
+    "Noqtanıñ qapalı, bozuq yaki yoq olğanını bir basuvnen bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Posılkanı taqip etip olamı?",
+    "Yoq. Kurer şirketiniñ saytını yaki programmasını qullan."
+   ],
+   [
+    "Saatlarğa inanmaq mümkünmi?",
+    "Er vaqıt degil. Müim iş içün işleticiden teşker."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "post_office": "poçta bölügi",
+  "post_box": "poçta qutusı",
+  "parcel_locker": "pakomat"
+ },
+ "filters": {
+  "office": "🏤 Bölükler",
+  "box": "📮 Qutular",
+  "locker": "📦 Pakomatlar"
+ }
+}

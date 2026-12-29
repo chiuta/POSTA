@@ -1,0 +1,57 @@
+{
+ "tagline": "oficinas de correos, buzones y taquillas",
+ "singular": "Punto postal",
+ "fields": {
+  "amenity": "Tipo",
+  "brand": "Marca",
+  "operator": "Gestor",
+  "opening_hours": "Horario",
+  "collection_times": "Horas de recogida",
+  "phone": "Teléfono",
+  "wheelchair": "Acceso en silla de ruedas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "closed": "⛔ Cerrado o averiado",
+  "gone": "❓ Ya no está"
+ },
+ "landing": {
+  "headline": "¿Dónde enviar o recoger?",
+  "lead": "Oficinas de correos, buzones y taquillas de paquetería de Rumanía, según OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Por tipo",
+    "Filtra por separado oficinas, buzones o taquillas (un tipo cada vez)."
+   ],
+   [
+    "⛔",
+    "¿Taquilla averiada?",
+    "Informa con un toque de que un punto está cerrado, averiado o ha desaparecido."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Puedo seguir un paquete?",
+    "No. Usa la web o la app de la mensajería."
+   ],
+   [
+    "¿Son fiables los horarios?",
+    "No necesariamente. Si es algo importante, compruébalo con el operador."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "post_office": "oficina de correos",
+  "post_box": "buzón",
+  "parcel_locker": "taquilla de paquetes"
+ },
+ "filters": {
+  "office": "🏤 Oficinas",
+  "box": "📮 Buzones",
+  "locker": "📦 Taquillas"
+ }
+}
