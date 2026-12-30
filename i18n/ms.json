@@ -1,0 +1,57 @@
+{
+ "tagline": "pejabat pos, peti surat dan loker bungkusan",
+ "singular": "Titik pos",
+ "fields": {
+  "amenity": "Jenis",
+  "brand": "Jenama",
+  "operator": "Pengendali",
+  "opening_hours": "Waktu operasi",
+  "collection_times": "Waktu kutipan surat",
+  "phone": "Telefon",
+  "wheelchair": "Akses kerusi roda"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "closed": "⛔ Tutup atau rosak",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana hendak hantar atau ambil?",
+  "lead": "Pejabat pos, peti surat dan loker bungkusan di Romania, menurut OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Mengikut jenis",
+    "Tapis pejabat pos, peti surat atau loker secara berasingan (satu jenis pada satu masa)."
+   ],
+   [
+    "⛔",
+    "Loker rosak?",
+    "Laporkan dengan satu ketikan bahawa sesuatu titik ditutup, rosak atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Bolehkah saya menjejak bungkusan?",
+    "Tidak. Guna laman atau aplikasi kurier."
+   ],
+   [
+    "Bolehkah waktu operasi dipercayai?",
+    "Tidak semestinya. Untuk urusan mendesak, semak dengan pengendali."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "post_office": "pejabat pos",
+  "post_box": "peti surat",
+  "parcel_locker": "loker bungkusan"
+ },
+ "filters": {
+  "office": "🏤 Pejabat pos",
+  "box": "📮 Peti surat",
+  "locker": "📦 Loker"
+ }
+}
