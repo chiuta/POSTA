@@ -1,0 +1,57 @@
+{
+ "tagline": "bưu cục, hộp thư và tủ nhận hàng",
+ "singular": "Điểm bưu chính",
+ "fields": {
+  "amenity": "Loại",
+  "brand": "Thương hiệu",
+  "operator": "Đơn vị vận hành",
+  "opening_hours": "Giờ mở cửa",
+  "collection_times": "Giờ lấy thư",
+  "phone": "Điện thoại",
+  "wheelchair": "Lối cho xe lăn"
+ },
+ "reports": {
+  "ok": "✅ Hoạt động",
+  "closed": "⛔ Đóng hoặc hỏng",
+  "gone": "❓ Biến mất"
+ },
+ "landing": {
+  "headline": "Gửi hoặc nhận ở đâu?",
+  "lead": "Bưu cục, hộp thư và tủ nhận hàng ở Romania, theo OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Theo loại",
+    "Lọc riêng bưu cục, hộp thư hoặc tủ (mỗi lần một loại)."
+   ],
+   [
+    "⛔",
+    "Tủ bị hỏng?",
+    "Báo bằng một chạm rằng một điểm đã đóng, hỏng hoặc mất."
+   ]
+  ],
+  "faq": [
+   [
+    "Theo dõi bưu kiện được không?",
+    "Không. Hãy dùng trang web hoặc ứng dụng của hãng chuyển phát."
+   ],
+   [
+    "Giờ mở cửa có tin được không?",
+    "Chưa chắc. Việc quan trọng thì hãy hỏi đơn vị vận hành."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "post_office": "bưu cục",
+  "post_box": "hộp thư",
+  "parcel_locker": "tủ nhận hàng"
+ },
+ "filters": {
+  "office": "🏤 Bưu cục",
+  "box": "📮 Hộp thư",
+  "locker": "📦 Tủ"
+ }
+}
