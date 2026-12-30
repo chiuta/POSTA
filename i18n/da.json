@@ -1,0 +1,57 @@
+{
+ "tagline": "posthuse, postkasser og pakkebokse",
+ "singular": "Postpunkt",
+ "fields": {
+  "amenity": "Type",
+  "brand": "Mærke",
+  "operator": "Operatør",
+  "opening_hours": "Åbningstider",
+  "collection_times": "Tømningstider",
+  "phone": "Telefon",
+  "wheelchair": "Kørestolsadgang"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "closed": "⛔ Lukket eller i stykker",
+  "gone": "❓ Væk"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg sende eller hente?",
+  "lead": "Posthuse, postkasser og pakkebokse i Rumænien ifølge OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Efter type",
+    "Filtrér posthuse, postkasser eller bokse hver for sig (én type ad gangen)."
+   ],
+   [
+    "⛔",
+    "Defekt pakkeboks?",
+    "Indberet med ét tryk, at et punkt er lukket, i stykker eller væk."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg spore en pakke?",
+    "Nej. Brug transportørens hjemmeside eller app."
+   ],
+   [
+    "Er åbningstiderne pålidelige?",
+    "Ikke nødvendigvis. Ved vigtige ting, så tjek hos operatøren."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "post_office": "posthus",
+  "post_box": "postkasse",
+  "parcel_locker": "pakkeboks"
+ },
+ "filters": {
+  "office": "🏤 Posthuse",
+  "box": "📮 Postkasser",
+  "locker": "📦 Pakkebokse"
+ }
+}

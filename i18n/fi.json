@@ -1,0 +1,57 @@
+{
+ "tagline": "postit, postilaatikot ja pakettiautomaatit",
+ "singular": "Postipiste",
+ "fields": {
+  "amenity": "Tyyppi",
+  "brand": "Merkki",
+  "operator": "Ylläpitäjä",
+  "opening_hours": "Aukioloajat",
+  "collection_times": "Tyhjennysajat",
+  "phone": "Puhelin",
+  "wheelchair": "Esteetön pyörätuolilla"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "closed": "⛔ Suljettu tai rikki",
+  "gone": "❓ Kadonnut"
+ },
+ "landing": {
+  "headline": "Mistä lähetän tai noudan?",
+  "lead": "Romanian postitoimipaikat, postilaatikot ja pakettiautomaatit OpenStreetMapin mukaan.",
+  "cards": [
+   [
+    "📦",
+    "Tyypin mukaan",
+    "Suodata toimipaikat, laatikot tai automaatit erikseen (yksi tyyppi kerrallaan)."
+   ],
+   [
+    "⛔",
+    "Rikkinäinen automaatti?",
+    "Ilmoita yhdellä napautuksella, että piste on kiinni, rikki tai kadonnut."
+   ]
+  ],
+  "faq": [
+   [
+    "Voiko paketin seurantaa tehdä?",
+    "Ei. Käytä kuljetusyhtiön sivua tai sovellusta."
+   ],
+   [
+    "Ovatko aukioloajat luotettavia?",
+    "Ei välttämättä. Tärkeässä asiassa varmista palveluntarjoajalta."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "post_office": "postitoimipaikka",
+  "post_box": "postilaatikko",
+  "parcel_locker": "pakettiautomaatti"
+ },
+ "filters": {
+  "office": "🏤 Toimipaikat",
+  "box": "📮 Postilaatikot",
+  "locker": "📦 Automaatit"
+ }
+}

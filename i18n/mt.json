@@ -1,0 +1,57 @@
+{
+ "tagline": "uffiċċji postali, kaxxi tal-posta u lockers",
+ "singular": "Punt postali",
+ "fields": {
+  "amenity": "Tip",
+  "brand": "Marka",
+  "operator": "Operatur",
+  "opening_hours": "Ħinijiet",
+  "collection_times": "Ħinijiet tal-ġbir",
+  "phone": "Telefon",
+  "wheelchair": "Aċċess bis-siġġu tar-roti"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "closed": "⛔ Magħluq jew miksur",
+  "gone": "❓ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Fejn nibgħat jew niġbor?",
+  "lead": "Uffiċċji postali, kaxxi tal-posta u lockers tal-pakketti fir-Rumanija, skont OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Skont it-tip",
+    "Iffiltra uffiċċji, kaxxi jew lockers separatament (tip wieħed kull darba)."
+   ],
+   [
+    "⛔",
+    "Locker miksur?",
+    "Irrapporta b’tektika waħda li punt magħluq, miksur jew sparixxa."
+   ]
+  ],
+  "faq": [
+   [
+    "Nista’ nsegwi pakkett?",
+    "Le. Uża s-sit jew l-app tal-kurrier."
+   ],
+   [
+    "Il-ħinijiet affidabbli?",
+    "Mhux bilfors. Għal xi ħaġa importanti, iċċekkja mal-operatur."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "post_office": "uffiċċju postali",
+  "post_box": "kaxxa tal-posta",
+  "parcel_locker": "locker tal-pakketti"
+ },
+ "filters": {
+  "office": "🏤 Uffiċċji",
+  "box": "📮 Kaxxi tal-posta",
+  "locker": "📦 Lockers"
+ }
+}

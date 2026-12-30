@@ -1,0 +1,57 @@
+{
+ "tagline": "pasta nodaļas, pastkastītes un pakomāti",
+ "singular": "Pasta punkts",
+ "fields": {
+  "amenity": "Tips",
+  "brand": "Zīmols",
+  "operator": "Apsaimniekotājs",
+  "opening_hours": "Darba laiks",
+  "collection_times": "Izņemšanas laiki",
+  "phone": "Tālrunis",
+  "wheelchair": "Pieejams ratiņkrēslā"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "closed": "⛔ Slēgts vai bojāts",
+  "gone": "❓ Pazudis"
+ },
+ "landing": {
+  "headline": "Kur nosūtīt vai saņemt?",
+  "lead": "Pasta nodaļas, pastkastītes un pakomāti Rumānijā pēc OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Pēc veida",
+    "Filtrē atsevišķi nodaļas, pastkastītes vai pakomātus (pa vienam veidam)."
+   ],
+   [
+    "⛔",
+    "Bojāts pakomāts?",
+    "Ar vienu pieskārienu ziņo, ka punkts ir slēgts, bojāts vai pazudis."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai var izsekot sūtījumu?",
+    "Nē. Izmanto kurjera vietni vai lietotni."
+   ],
+   [
+    "Vai darba laiks ir uzticams?",
+    "Ne obligāti. Svarīgā gadījumā pārbaudi pie operatora."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "post_office": "pasta nodaļa",
+  "post_box": "pastkastīte",
+  "parcel_locker": "pakomāts"
+ },
+ "filters": {
+  "office": "🏤 Nodaļas",
+  "box": "📮 Pastkastītes",
+  "locker": "📦 Pakomāti"
+ }
+}

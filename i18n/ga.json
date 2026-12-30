@@ -1,0 +1,57 @@
+{
+ "tagline": "oifigí poist, boscaí poist agus taisceadáin",
+ "singular": "Pointe poist",
+ "fields": {
+  "amenity": "Cineál",
+  "brand": "Branda",
+  "operator": "Oibreoir",
+  "opening_hours": "Uaireanta",
+  "collection_times": "Amanna bailithe",
+  "phone": "Fón",
+  "wheelchair": "Rochtain do chathaoir rothaí"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "closed": "⛔ Dúnta nó briste",
+  "gone": "❓ Imithe"
+ },
+ "landing": {
+  "headline": "Cá seolfaidh nó cá mbaileoidh mé?",
+  "lead": "Oifigí poist, boscaí poist agus taisceadáin bheartán sa Rómáin, de réir OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "De réir cineáil",
+    "Scag oifigí, boscaí nó taisceadáin ar leithligh (cineál amháin ag an am)."
+   ],
+   [
+    "⛔",
+    "Taisceadán briste?",
+    "Tuairiscigh le tapáil amháin go bhfuil pointe dúnta, briste nó imithe."
+   ]
+  ],
+  "faq": [
+   [
+    "An féidir beartán a rianú?",
+    "Ní féidir. Úsáid suíomh nó aip an chúiréara."
+   ],
+   [
+    "An bhfuil na huaireanta iontaofa?",
+    "Ní gá. Le haghaidh rud tábhachtach, seiceáil leis an oibreoir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "post_office": "oifig an phoist",
+  "post_box": "bosca poist",
+  "parcel_locker": "taisceadán beartán"
+ },
+ "filters": {
+  "office": "🏤 Oifigí",
+  "box": "📮 Boscaí poist",
+  "locker": "📦 Taisceadáin"
+ }
+}

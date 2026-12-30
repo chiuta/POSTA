@@ -1,0 +1,57 @@
+{
+ "tagline": "postkantoren, brievenbussen en pakketkluizen",
+ "singular": "Postpunt",
+ "fields": {
+  "amenity": "Type",
+  "brand": "Merk",
+  "operator": "Exploitant",
+  "opening_hours": "Openingstijden",
+  "collection_times": "Lichtingstijden",
+  "phone": "Telefoon",
+  "wheelchair": "Rolstoeltoegang"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "closed": "⛔ Gesloten of kapot",
+  "gone": "❓ Verdwenen"
+ },
+ "landing": {
+  "headline": "Waar verstuur of haal ik af?",
+  "lead": "Postkantoren, brievenbussen en pakketkluizen in Roemenië volgens OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Op type",
+    "Filter kantoren, brievenbussen of kluizen apart (één type tegelijk)."
+   ],
+   [
+    "⛔",
+    "Kapotte kluis?",
+    "Meld met één tik dat een punt dicht, kapot of verdwenen is."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan ik een pakket volgen?",
+    "Nee. Gebruik de website of app van de vervoerder."
+   ],
+   [
+    "Kloppen de openingstijden?",
+    "Niet per se. Controleer bij iets belangrijks bij de exploitant."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "post_office": "postkantoor",
+  "post_box": "brievenbus",
+  "parcel_locker": "pakketkluis"
+ },
+ "filters": {
+  "office": "🏤 Kantoren",
+  "box": "📮 Brievenbussen",
+  "locker": "📦 Kluizen"
+ }
+}

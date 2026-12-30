@@ -1,0 +1,57 @@
+{
+ "tagline": "postombud, brevlådor och paketboxar",
+ "singular": "Postpunkt",
+ "fields": {
+  "amenity": "Typ",
+  "brand": "Varumärke",
+  "operator": "Operatör",
+  "opening_hours": "Öppettider",
+  "collection_times": "Tömningstider",
+  "phone": "Telefon",
+  "wheelchair": "Rullstolsanpassat"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "closed": "⛔ Stängd eller trasig",
+  "gone": "❓ Borta"
+ },
+ "landing": {
+  "headline": "Var skickar eller hämtar jag?",
+  "lead": "Postkontor, brevlådor och paketboxar i Rumänien enligt OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Efter typ",
+    "Filtrera kontor, brevlådor eller boxar var för sig (en typ i taget)."
+   ],
+   [
+    "⛔",
+    "Trasig paketbox?",
+    "Rapportera med ett tryck att en punkt är stängd, trasig eller borta."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jag spåra ett paket?",
+    "Nej. Använd fraktbolagets webbplats eller app."
+   ],
+   [
+    "Stämmer öppettiderna?",
+    "Inte nödvändigtvis. Kontrollera viktiga saker med operatören."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "post_office": "postkontor",
+  "post_box": "brevlåda",
+  "parcel_locker": "paketbox"
+ },
+ "filters": {
+  "office": "🏤 Kontor",
+  "box": "📮 Brevlådor",
+  "locker": "📦 Paketboxar"
+ }
+}

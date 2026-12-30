@@ -1,0 +1,57 @@
+{
+ "tagline": "postkontorid, postkastid ja pakiautomaadid",
+ "singular": "Postipunkt",
+ "fields": {
+  "amenity": "Tüüp",
+  "brand": "Kaubamärk",
+  "operator": "Haldaja",
+  "opening_hours": "Lahtiolekuajad",
+  "collection_times": "Tühjendamise ajad",
+  "phone": "Telefon",
+  "wheelchair": "Ratastooliga ligipääs"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "closed": "⛔ Suletud või katki",
+  "gone": "❓ Kadunud"
+ },
+ "landing": {
+  "headline": "Kust saata või kätte saada?",
+  "lead": "Rumeenia postkontorid, postkastid ja pakiautomaadid OpenStreetMapi järgi.",
+  "cards": [
+   [
+    "📦",
+    "Liigi järgi",
+    "Filtreeri postkontoreid, postkaste või automaate eraldi (üks liik korraga)."
+   ],
+   [
+    "⛔",
+    "Katkine pakiautomaat?",
+    "Teata ühe puudutusega, et punkt on suletud, katki või kadunud."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas saab pakki jälgida?",
+    "Ei. Kasuta kulleri veebilehte või rakendust."
+   ],
+   [
+    "Kas lahtiolekuajad on usaldusväärsed?",
+    "Mitte tingimata. Olulise asja puhul kontrolli teenusepakkujalt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "post_office": "postkontor",
+  "post_box": "postkast",
+  "parcel_locker": "pakiautomaat"
+ },
+ "filters": {
+  "office": "🏤 Postkontorid",
+  "box": "📮 Postkastid",
+  "locker": "📦 Pakiautomaadid"
+ }
+}

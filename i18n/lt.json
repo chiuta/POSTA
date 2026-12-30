@@ -1,0 +1,57 @@
+{
+ "tagline": "paštai, pašto dėžutės ir paštomatai",
+ "singular": "Pašto taškas",
+ "fields": {
+  "amenity": "Tipas",
+  "brand": "Prekės ženklas",
+  "operator": "Operatorius",
+  "opening_hours": "Darbo laikas",
+  "collection_times": "Paėmimo laikai",
+  "phone": "Telefonas",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "closed": "⛔ Uždaryta ar sugedusi",
+  "gone": "❓ Dingusi"
+ },
+ "landing": {
+  "headline": "Kur išsiųsti ar atsiimti?",
+  "lead": "Pašto skyriai, pašto dėžutės ir paštomatai Rumunijoje pagal OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Pagal tipą",
+    "Atskirai filtruokite skyrius, dėžutes ar paštomatus (po vieną tipą)."
+   ],
+   [
+    "⛔",
+    "Sugedęs paštomatas?",
+    "Vienu bakstelėjimu praneškite, kad taškas uždarytas, sugedęs ar dingęs."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar galima sekti siuntą?",
+    "Ne. Naudokite kurjerio svetainę ar programėlę."
+   ],
+   [
+    "Ar darbo laikas patikimas?",
+    "Nebūtinai. Svarbiu atveju pasitikslinkite pas operatorių."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "post_office": "pašto skyrius",
+  "post_box": "pašto dėžutė",
+  "parcel_locker": "paštomatas"
+ },
+ "filters": {
+  "office": "🏤 Skyriai",
+  "box": "📮 Pašto dėžutės",
+  "locker": "📦 Paštomatai"
+ }
+}

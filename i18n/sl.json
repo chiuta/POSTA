@@ -1,0 +1,57 @@
+{
+ "tagline": "pošte, poštni nabiralniki in paketomati",
+ "singular": "Poštna točka",
+ "fields": {
+  "amenity": "Vrsta",
+  "brand": "Znamka",
+  "operator": "Upravljavec",
+  "opening_hours": "Delovni čas",
+  "collection_times": "Časi praznjenja",
+  "phone": "Telefon",
+  "wheelchair": "Dostop z vozičkom"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "closed": "⛔ Zaprto ali pokvarjeno",
+  "gone": "❓ Ni več"
+ },
+ "landing": {
+  "headline": "Kje poslati ali prevzeti?",
+  "lead": "Pošte, poštni nabiralniki in paketomati v Romuniji po OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Po vrsti",
+    "Ločeno filtrirajte pošte, nabiralnike ali paketomate (po eno vrsto)."
+   ],
+   [
+    "⛔",
+    "Pokvarjen paketomat?",
+    "Z enim dotikom sporočite, da je točka zaprta, pokvarjena ali je ni več."
+   ]
+  ],
+  "faq": [
+   [
+    "Lahko sledim paketu?",
+    "Ne. Uporabite spletno stran ali aplikacijo dostavljavca."
+   ],
+   [
+    "Je delovni čas zanesljiv?",
+    "Ne nujno. Pri pomembnih stvareh preverite pri izvajalcu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "post_office": "pošta",
+  "post_box": "poštni nabiralnik",
+  "parcel_locker": "paketomat"
+ },
+ "filters": {
+  "office": "🏤 Pošte",
+  "box": "📮 Nabiralniki",
+  "locker": "📦 Paketomati"
+ }
+}
