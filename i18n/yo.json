@@ -1,0 +1,57 @@
+{
+ "tagline": "àwọn ọ́fíìsì ìfìwéránṣẹ́, àpótí lẹ́tà àti àpótí ìgbẹ́rù",
+ "singular": "Ojú-ibi ìfìwéránṣẹ́",
+ "fields": {
+  "amenity": "Irú",
+  "brand": "Àmì ilé-iṣẹ́",
+  "operator": "Olùṣàkóso",
+  "opening_hours": "Àwọn wákàtí",
+  "collection_times": "Àwọn àkókò ìkólẹ́tà",
+  "phone": "Fóònù",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "closed": "⛔ Ó ti pa tàbí ó bàjẹ́",
+  "gone": "❓ Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni kí n ti firánṣẹ́ tàbí gbà?",
+  "lead": "Àwọn ọ́fíìsì ìfìwéránṣẹ́, àpótí lẹ́tà àti àpótí ìgbẹ́rù ní Romania, gẹ́gẹ́ bí OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Nípa irú",
+    "Sẹ́ àwọn ọ́fíìsì, àpótí lẹ́tà tàbí àpótí ìgbẹ́rù lọ́tọ̀ọ̀tọ̀ (irú kan lẹ́ẹ̀kan)."
+   ],
+   [
+    "⛔",
+    "Àpótí ìgbẹ́rù bàjẹ́?",
+    "Jábọ̀ pẹ̀lú ìtẹ̀ kan pé ojú-ibi kan ti pa, ó bàjẹ́ tàbí kò sí mọ́."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé mo lè tọpinpin ẹrù mi?",
+    "Rárá. Lo ojúlé wẹ́ẹ̀bù tàbí áàpù ilé-iṣẹ́ agbẹ́rù."
+   ],
+   [
+    "Ṣé àwọn wákàtí náà ṣeé gbẹ́kẹ̀lé?",
+    "Kì í ṣe dandan. Fún ohunkóhun tó ṣe pàtàkì, ṣàyẹ̀wò lọ́dọ̀ olùṣàkóso."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "post_office": "ọ́fíìsì ìfìwéránṣẹ́",
+  "post_box": "àpótí lẹ́tà",
+  "parcel_locker": "àpótí ìgbẹ́rù"
+ },
+ "filters": {
+  "office": "🏤 Àwọn ọ́fíìsì",
+  "box": "📮 Àwọn àpótí lẹ́tà",
+  "locker": "📦 Àwọn àpótí ìgbẹ́rù"
+ }
+}

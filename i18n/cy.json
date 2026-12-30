@@ -1,0 +1,57 @@
+{
+ "tagline": "swyddfeydd post, blychau post a loceri parseli",
+ "singular": "Pwynt post",
+ "fields": {
+  "amenity": "Math",
+  "brand": "Brand",
+  "operator": "Gweithredwr",
+  "opening_hours": "Oriau",
+  "collection_times": "Amseroedd casglu",
+  "phone": "Ffôn",
+  "wheelchair": "Mynediad i gadair olwyn"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "closed": "⛔ Ar gau neu wedi torri",
+  "gone": "❓ Wedi mynd"
+ },
+ "landing": {
+  "headline": "Ble i anfon neu gasglu?",
+  "lead": "Swyddfeydd post, blychau post a loceri parseli yn Rwmania, yn ôl OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Yn ôl math",
+    "Hidlwch swyddfeydd, blychau post neu loceri ar wahân (un math ar y tro)."
+   ],
+   [
+    "⛔",
+    "Locer wedi torri?",
+    "Rhowch wybod ag un tap fod pwynt ar gau, wedi torri neu wedi mynd."
+   ]
+  ],
+  "faq": [
+   [
+    "Alla i olrhain parsel?",
+    "Na allwch. Defnyddiwch wefan neu ap y cludwr."
+   ],
+   [
+    "Ydy'r oriau'n ddibynadwy?",
+    "Ddim o reidrwydd. Ar gyfer unrhyw beth pwysig, holwch y gweithredwr."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "post_office": "swyddfa bost",
+  "post_box": "blwch post",
+  "parcel_locker": "locer parseli"
+ },
+ "filters": {
+  "office": "🏤 Swyddfeydd",
+  "box": "📮 Blychau post",
+  "locker": "📦 Loceri"
+ }
+}

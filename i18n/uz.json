@@ -1,0 +1,57 @@
+{
+ "tagline": "pochta boʻlimlari, pochta qutilari va posilka avtomatlari",
+ "singular": "Pochta nuqtasi",
+ "fields": {
+  "amenity": "Turi",
+  "brand": "Brend",
+  "operator": "Operator",
+  "opening_hours": "Ish vaqti",
+  "collection_times": "Xatlarni olib ketish vaqti",
+  "phone": "Telefon",
+  "wheelchair": "Nogironlar aravachasida kirish"
+ },
+ "reports": {
+  "ok": "✅ Ishlaydi",
+  "closed": "⛔ Yopiq yoki buzilgan",
+  "gone": "❓ Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Qayerdan joʻnatish yoki olish mumkin?",
+  "lead": "Ruminiyadagi pochta boʻlimlari, pochta qutilari va posilka avtomatlari, OpenStreetMap boʻyicha.",
+  "cards": [
+   [
+    "📦",
+    "Turi boʻyicha",
+    "Boʻlimlar, pochta qutilari yoki avtomatlarni alohida filtrlang (bir vaqtda bitta tur)."
+   ],
+   [
+    "⛔",
+    "Avtomat buzilganmi?",
+    "Nuqta yopiq, buzilgan yoki yoʻq boʻlganini bir bosishda xabar qiling."
+   ]
+  ],
+  "faq": [
+   [
+    "Posilkani kuzatsa boʻladimi?",
+    "Yoʻq. Kuryerlik xizmatining veb-sayti yoki ilovasidan foydalaning."
+   ],
+   [
+    "Ish vaqti ishonchlimi?",
+    "Shart emas. Muhim ish boʻlsa, operatordan aniqlang."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "post_office": "pochta boʻlimi",
+  "post_box": "pochta qutisi",
+  "parcel_locker": "posilka avtomati"
+ },
+ "filters": {
+  "office": "🏤 Boʻlimlar",
+  "box": "📮 Pochta qutilari",
+  "locker": "📦 Posilka avtomatlari"
+ }
+}

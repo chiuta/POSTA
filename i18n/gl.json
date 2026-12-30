@@ -1,0 +1,57 @@
+{
+ "tagline": "oficinas de correos, caixas de correo e armarios de paquetería",
+ "singular": "Punto postal",
+ "fields": {
+  "amenity": "Tipo",
+  "brand": "Marca",
+  "operator": "Operador",
+  "opening_hours": "Horario",
+  "collection_times": "Horas de recollida",
+  "phone": "Teléfono",
+  "wheelchair": "Acceso en cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "closed": "⛔ Pechado ou avariado",
+  "gone": "❓ Desaparecida"
+ },
+ "landing": {
+  "headline": "Onde enviar ou recoller?",
+  "lead": "Oficinas de correos, caixas de correo e armarios de paquetería de Romanía, segundo OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Por tipo",
+    "Filtra por separado oficinas, caixas de correo ou armarios (un tipo de cada vez)."
+   ],
+   [
+    "⛔",
+    "Armario avariado?",
+    "Comunica cun toque que un punto está pechado, avariado ou xa non existe."
+   ]
+  ],
+  "faq": [
+   [
+    "Podo seguir un paquete?",
+    "Non. Usa o sitio web ou a aplicación da empresa de mensaxería."
+   ],
+   [
+    "Son fiables os horarios?",
+    "Non necesariamente. Para calquera cousa importante, compróbao co operador."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "post_office": "oficina de correos",
+  "post_box": "caixa de correo",
+  "parcel_locker": "armario de paquetería"
+ },
+ "filters": {
+  "office": "🏤 Oficinas",
+  "box": "📮 Caixas de correo",
+  "locker": "📦 Armarios"
+ }
+}

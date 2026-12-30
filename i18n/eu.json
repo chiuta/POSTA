@@ -1,0 +1,57 @@
+{
+ "tagline": "posta-bulegoak, postontziak eta paketeentzako armairuak",
+ "singular": "Posta-puntua",
+ "fields": {
+  "amenity": "Mota",
+  "brand": "Marka",
+  "operator": "Operadorea",
+  "opening_hours": "Ordutegia",
+  "collection_times": "Bilketa-orduak",
+  "phone": "Telefonoa",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "closed": "⛔ Itxita edo hautsita",
+  "gone": "❓ Desagertuta"
+ },
+ "landing": {
+  "headline": "Nondik bidali edo non jaso?",
+  "lead": "Errumaniako posta-bulegoak, postontziak eta paketeentzako armairuak, OpenStreetMap-en arabera.",
+  "cards": [
+   [
+    "📦",
+    "Motaren arabera",
+    "Iragazi bulegoak, postontziak edo armairuak bereizita (mota bat aldi berean)."
+   ],
+   [
+    "⛔",
+    "Armairua hautsita?",
+    "Jakinarazi sakatze bakarrarekin puntu bat itxita, hautsita edo desagertuta dagoela."
+   ]
+  ],
+  "faq": [
+   [
+    "Pakete baten jarraipena egin dezaket?",
+    "Ez. Erabili mezularitza-enpresaren webgunea edo aplikazioa."
+   ],
+   [
+    "Fidagarriak dira ordutegiak?",
+    "Ez nahitaez. Zerbait garrantzitsua bada, egiaztatu operadorearekin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "post_office": "posta-bulegoa",
+  "post_box": "postontzia",
+  "parcel_locker": "paketeentzako armairua"
+ },
+ "filters": {
+  "office": "🏤 Bulegoak",
+  "box": "📮 Postontziak",
+  "locker": "📦 Armairuak"
+ }
+}

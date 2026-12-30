@@ -1,0 +1,57 @@
+{
+ "tagline": "Postbüroen, Bréifboîten a Päckchersautomaten",
+ "singular": "Postpunkt",
+ "fields": {
+  "amenity": "Typ",
+  "brand": "Mark",
+  "operator": "Bedreiwer",
+  "opening_hours": "Ëffnungszäiten",
+  "collection_times": "Zäite vun der Eidelung",
+  "phone": "Telefon",
+  "wheelchair": "Zougang mam Rollstull"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "closed": "⛔ Zou oder futti",
+  "gone": "❓ Fort"
+ },
+ "landing": {
+  "headline": "Wou schécken oder ofhuelen?",
+  "lead": "Postbüroen, Bréifboîten a Päckchersautomaten a Rumänien, no OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "No Typ",
+    "Filtert Postbüroen, Bréifboîten oder Automaten getrennt (een Typ op eemol)."
+   ],
+   [
+    "⛔",
+    "Automat futti?",
+    "Mellt mat engem Tipp, datt e Punkt zou, futti oder fort ass."
+   ]
+  ],
+  "faq": [
+   [
+    "Kann ech e Pak suivéieren?",
+    "Nee. Benotzt de Website oder d'App vum Liwwerdéngscht."
+   ],
+   [
+    "Sinn d'Ëffnungszäiten zouverlässeg?",
+    "Net onbedéngt. Bei wichtege Saache frot beim Bedreiwer no."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "post_office": "Postbüro",
+  "post_box": "Bréifboîte",
+  "parcel_locker": "Päckchersautomat"
+ },
+ "filters": {
+  "office": "🏤 Büroen",
+  "box": "📮 Bréifboîten",
+  "locker": "📦 Automaten"
+ }
+}

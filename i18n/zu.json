@@ -1,0 +1,57 @@
+{
+ "tagline": "amaposi, amabhokisi eposi nama-locker amaphasela",
+ "singular": "Iphuzu leposi",
+ "fields": {
+  "amenity": "Uhlobo",
+  "brand": "Umkhiqizo",
+  "operator": "Umsebenzisi ophethe",
+  "opening_hours": "Amahora",
+  "collection_times": "Izikhathi zokuqoqwa",
+  "phone": "Ucingo",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "closed": "⛔ Kuvaliwe noma kuphukile",
+  "gone": "❓ Akusekho"
+ },
+ "landing": {
+  "headline": "Uthumelaphi noma ulandaphi?",
+  "lead": "Amaposi, amabhokisi eposi nama-locker amaphasela eRomania, ngokusho kwe-OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Ngohlobo",
+    "Hlunga amaposi, amabhokisi eposi noma ama-locker ngokwahlukana (uhlobo olulodwa ngesikhathi)."
+   ],
+   [
+    "⛔",
+    "I-locker ephukile?",
+    "Bika ngokuthepha kanye ukuthi iphuzu livaliwe, liphukile noma alisekho."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ngingalandelela iphasela?",
+    "Cha. Sebenzisa iwebhusayithi noma i-app yenkampani ethutha amaphasela."
+   ],
+   [
+    "Ingabe amahora athembekile?",
+    "Akunjalo ngempela. Kunoma yini ebalulekile, qinisekisa nomphathi wesevisi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "post_office": "iposi",
+  "post_box": "ibhokisi leposi",
+  "parcel_locker": "i-locker yamaphasela"
+ },
+ "filters": {
+  "office": "🏤 Amaposi",
+  "box": "📮 Amabhokisi eposi",
+  "locker": "📦 Ama-locker"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "tagline": "poçt şöbələri, poçt qutuları və bağlama şkafları",
+ "singular": "Poçt məntəqəsi",
+ "fields": {
+  "amenity": "Növ",
+  "brand": "Brend",
+  "operator": "Operator",
+  "opening_hours": "İş saatları",
+  "collection_times": "Məktubların götürülmə vaxtları",
+  "phone": "Telefon",
+  "wheelchair": "Əlil arabası ilə giriş"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "closed": "⛔ Bağlıdır və ya sınıqdır",
+  "gone": "❓ Yoxdur"
+ },
+ "landing": {
+  "headline": "Haradan göndərmək və ya götürmək olar?",
+  "lead": "Rumıniyadakı poçt şöbələri, poçt qutuları və bağlama şkafları, OpenStreetMap üzrə.",
+  "cards": [
+   [
+    "📦",
+    "Növə görə",
+    "Şöbələri, poçt qutularını və ya şkafları ayrıca filtrləyin (hər dəfə bir növ)."
+   ],
+   [
+    "⛔",
+    "Sınıq bağlama şkafı?",
+    "Məntəqənin bağlı, sınıq və ya yox olduğunu bir toxunuşla bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Bağlamanı izləyə bilərəmmi?",
+    "Xeyr. Kuryer xidmətinin veb-saytından və ya tətbiqindən istifadə edin."
+   ],
+   [
+    "İş saatları etibarlıdırmı?",
+    "Mütləq deyil. Vacib işlər üçün operatordan yoxlayın."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "post_office": "poçt şöbəsi",
+  "post_box": "poçt qutusu",
+  "parcel_locker": "bağlama şkafı"
+ },
+ "filters": {
+  "office": "🏤 Şöbələr",
+  "box": "📮 Poçt qutuları",
+  "locker": "📦 Şkaflar"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "tagline": "gidajen waya, akwatunan wasiƙa da maɓoyar ƙunshi",
+ "singular": "Wurin aikewa",
+ "fields": {
+  "amenity": "Iri",
+  "brand": "Alamar kamfani",
+  "operator": "Mai gudanarwa",
+  "opening_hours": "Lokutan aiki",
+  "collection_times": "Lokutan tattarawa",
+  "phone": "Waya",
+  "wheelchair": "Shigar keken guragu"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "closed": "⛔ A rufe ko ya lalace",
+  "gone": "❓ Ya ɓace"
+ },
+ "landing": {
+  "headline": "A ina za a aika ko a karɓa?",
+  "lead": "Gidajen waya, akwatunan wasiƙa da maɓoyar ƙunshi a Romania, bisa OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Ta iri",
+    "Tace ofisoshi, akwatunan wasiƙa ko maɓoya daban-daban (iri ɗaya a lokaci guda)."
+   ],
+   [
+    "⛔",
+    "Maɓoya ta lalace?",
+    "Ba da rahoto da dannawa ɗaya cewa wuri a rufe yake, ya lalace ko ya ɓace."
+   ]
+  ],
+  "faq": [
+   [
+    "Zan iya bibiyar ƙunshi?",
+    "A'a. Yi amfani da shafin yanar gizo ko manhajar kamfanin aikewa."
+   ],
+   [
+    "Ana iya dogaro da lokutan aikin?",
+    "Ba lallai ba. Ga duk wani abu mai muhimmanci, tabbatar da mai gudanarwa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "post_office": "gidan waya",
+  "post_box": "akwatin wasiƙa",
+  "parcel_locker": "maɓoyar ƙunshi"
+ },
+ "filters": {
+  "office": "🏤 Ofisoshi",
+  "box": "📮 Akwatunan wasiƙa",
+  "locker": "📦 Maɓoyi"
+ }
+}

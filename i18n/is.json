@@ -1,0 +1,57 @@
+{
+ "tagline": "pósthús, póstkassar og póstbox",
+ "singular": "Póststaður",
+ "fields": {
+  "amenity": "Tegund",
+  "brand": "Vörumerki",
+  "operator": "Rekstraraðili",
+  "opening_hours": "Opnunartími",
+  "collection_times": "Tæmingartímar",
+  "phone": "Sími",
+  "wheelchair": "Hjólastólaaðgengi"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "closed": "⛔ Lokað eða bilað",
+  "gone": "❓ Horfið"
+ },
+ "landing": {
+  "headline": "Hvar get ég sent eða sótt?",
+  "lead": "Pósthús, póstkassar og póstbox í Rúmeníu samkvæmt OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Eftir tegund",
+    "Síaðu pósthús, póstkassa eða póstbox sérstaklega (eina tegund í einu)."
+   ],
+   [
+    "⛔",
+    "Bilað póstbox?",
+    "Tilkynntu með einni snertingu að staður sé lokaður, bilaður eða horfinn."
+   ]
+  ],
+  "faq": [
+   [
+    "Get ég rakið sendingu?",
+    "Nei. Notaðu vefsíðu eða app flutningsaðilans."
+   ],
+   [
+    "Er opnunartíminn áreiðanlegur?",
+    "Ekki endilega. Ef eitthvað skiptir máli skaltu kanna það hjá rekstraraðilanum."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "post_office": "pósthús",
+  "post_box": "póstkassi",
+  "parcel_locker": "póstbox"
+ },
+ "filters": {
+  "office": "🏤 Pósthús",
+  "box": "📮 Póstkassar",
+  "locker": "📦 Póstbox"
+ }
+}

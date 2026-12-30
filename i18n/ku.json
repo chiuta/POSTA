@@ -1,0 +1,57 @@
+{
+ "tagline": "postexane, sindoqên postê û dolabên pakêtan",
+ "singular": "Xala postê",
+ "fields": {
+  "amenity": "Cure",
+  "brand": "Marka",
+  "operator": "Operator",
+  "opening_hours": "Demjimêr",
+  "collection_times": "Demên berhevkirinê",
+  "phone": "Telefon",
+  "wheelchair": "Gihîştina bi kursiya bi teker"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "closed": "⛔ Girtî an xerabe",
+  "gone": "❓ Wenda bûye"
+ },
+ "landing": {
+  "headline": "Ji ku bişînî an werbigirî?",
+  "lead": "Postexane, sindoqên postê û dolabên pakêtan ên li Romanyayê, li gorî OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Li gorî cureyê",
+    "Postexane, sindoqên postê an dolaban cuda parzûn bike (her carê cureyek)."
+   ],
+   [
+    "⛔",
+    "Dolab xerabe ye?",
+    "Bi tikandinekê ragihîne ku xalek girtî, xerabe an wenda ye."
+   ]
+  ],
+  "faq": [
+   [
+    "Ez dikarim pakêtekê bişopînim?",
+    "Na. Malper an sepana kuryeyê bi kar bîne."
+   ],
+   [
+    "Demjimêr pêbawer in?",
+    "Ne bi mecbûrî. Ji bo her tiştê girîng, bi operator re kontrol bike."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "post_office": "postexane",
+  "post_box": "sindoqa postê",
+  "parcel_locker": "dolaba pakêtan"
+ },
+ "filters": {
+  "office": "🏤 Postexane",
+  "box": "📮 Sindoqên postê",
+  "locker": "📦 Dolab"
+ }
+}

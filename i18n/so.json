@@ -1,0 +1,57 @@
+{
+ "tagline": "xafiisyada boostada, sanduuqyada boostada iyo khaanadaha baakadaha",
+ "singular": "Goob boosto",
+ "fields": {
+  "amenity": "Nooca",
+  "brand": "Summadda",
+  "operator": "Hawlwadeenka",
+  "opening_hours": "Saacadaha",
+  "collection_times": "Saacadaha ururinta",
+  "phone": "Telefoon",
+  "wheelchair": "Gelitaanka kursiga curyaanka"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "closed": "⛔ Wuu xiran yahay ama jaban yahay",
+  "gone": "❓ Ma joogo"
+ },
+ "landing": {
+  "headline": "Xaggee wax laga diraa ama laga qaataa?",
+  "lead": "Xafiisyada boostada, sanduuqyada boostada iyo khaanadaha baakadaha ee Romania, sida OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Nooc ahaan",
+    "Si gaar ah u shaandhee xafiisyada, sanduuqyada ama khaanadaha (hal nooc markiiba)."
+   ],
+   [
+    "⛔",
+    "Khaanad jaban?",
+    "Hal taabasho ku soo sheeg in goob xiran tahay, jaban tahay ama aysan jirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Baakad ma la socon karaa?",
+    "Maya. Isticmaal mareegta ama app-ka shirkadda gaarsiinta."
+   ],
+   [
+    "Saacadaha ma lagu kalsoonaan karaa?",
+    "Daruuri maaha. Wax kasta oo muhiim ah, ka hubi hawlwadeenka."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "post_office": "xafiis boosto",
+  "post_box": "sanduuq boosto",
+  "parcel_locker": "khaanad baakado"
+ },
+ "filters": {
+  "office": "🏤 Xafiisyo",
+  "box": "📮 Sanduuqyo boosto",
+  "locker": "📦 Khaanado"
+ }
+}
