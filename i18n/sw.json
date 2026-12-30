@@ -1,0 +1,57 @@
+{
+ "tagline": "ofisi za posta, masanduku ya barua na makabati ya vifurushi",
+ "singular": "Kituo cha posta",
+ "fields": {
+  "amenity": "Aina",
+  "brand": "Chapa",
+  "operator": "Mwendeshaji",
+  "opening_hours": "Saa za kazi",
+  "collection_times": "Saa za kukusanya",
+  "phone": "Simu",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu"
+ },
+ "reports": {
+  "ok": "✅ Kinafanya kazi",
+  "closed": "⛔ Kimefungwa au kimeharibika",
+  "gone": "❓ Imetoweka"
+ },
+ "landing": {
+  "headline": "Nitume au nichukue wapi?",
+  "lead": "Ofisi za posta, masanduku ya barua na makabati ya vifurushi nchini Romania, kwa mujibu wa OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Kwa aina",
+    "Chuja ofisi, masanduku au makabati kando (aina moja kwa wakati)."
+   ],
+   [
+    "⛔",
+    "Kabati limeharibika?",
+    "Ripoti kwa mguso mmoja kwamba kituo kimefungwa, kimeharibika au kimetoweka."
+   ]
+  ],
+  "faq": [
+   [
+    "Naweza kufuatilia kifurushi?",
+    "Hapana. Tumia tovuti au programu ya msafirishaji."
+   ],
+   [
+    "Je, saa hizo zinaaminika?",
+    "Si lazima. Kwa jambo muhimu, hakiki na mwendeshaji."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "post_office": "ofisi ya posta",
+  "post_box": "sanduku la barua",
+  "parcel_locker": "kabati la vifurushi"
+ },
+ "filters": {
+  "office": "🏤 Ofisi",
+  "box": "📮 Masanduku ya barua",
+  "locker": "📦 Makabati"
+ }
+}
