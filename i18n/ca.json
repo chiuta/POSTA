@@ -1,0 +1,57 @@
+{
+ "tagline": "oficines de correus, bústies i armaris de paquets",
+ "singular": "Punt postal",
+ "fields": {
+  "amenity": "Tipus",
+  "brand": "Marca",
+  "operator": "Operador",
+  "opening_hours": "Horari",
+  "collection_times": "Hores de recollida",
+  "phone": "Telèfon",
+  "wheelchair": "Accés amb cadira de rodes"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "closed": "⛔ Tancat o avariat",
+  "gone": "❓ Desaparegut"
+ },
+ "landing": {
+  "headline": "On envio o recullo?",
+  "lead": "Oficines de correus, bústies i armaris de paquets de Romania, segons OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Per tipus",
+    "Filtreu oficines, bústies o armaris per separat (un tipus cada vegada)."
+   ],
+   [
+    "⛔",
+    "Armari avariat?",
+    "Informeu amb un toc que un punt està tancat, avariat o ha desaparegut."
+   ]
+  ],
+  "faq": [
+   [
+    "Puc seguir un paquet?",
+    "No. Useu el web o l'aplicació del transportista."
+   ],
+   [
+    "L'horari és fiable?",
+    "No necessàriament. Per a coses urgents, comproveu-ho amb l'operador."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "post_office": "oficina de correus",
+  "post_box": "bústia",
+  "parcel_locker": "armari de paquets"
+ },
+ "filters": {
+  "office": "🏤 Correus",
+  "box": "📮 Bústia",
+  "locker": "📦 Armari"
+ }
+}
