@@ -1,0 +1,57 @@
+{
+ "tagline": "mga post office, buson at parcel locker",
+ "singular": "Puntong pangkoreo",
+ "fields": {
+  "amenity": "Uri",
+  "brand": "Brand",
+  "operator": "Operator",
+  "opening_hours": "Oras",
+  "collection_times": "Mga oras ng pagkolekta",
+  "phone": "Telepono",
+  "wheelchair": "Access sa wheelchair"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "closed": "⛔ Sarado o sira",
+  "gone": "❓ Wala na"
+ },
+ "landing": {
+  "headline": "Saan magpapadala o kukuha?",
+  "lead": "Mga post office, buson at parcel locker sa Romania, ayon sa OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Ayon sa uri",
+    "I-filter nang hiwalay ang mga opisina, buson o locker (isang uri bawat beses)."
+   ],
+   [
+    "⛔",
+    "Sirang locker?",
+    "Iulat sa isang tap na ang punto ay sarado, sira o wala na."
+   ]
+  ],
+  "faq": [
+   [
+    "Masusubaybayan ko ba ang parsela?",
+    "Hindi. Gamitin ang website o app ng courier."
+   ],
+   [
+    "Maaasahan ba ang mga oras?",
+    "Hindi naman tiyak. Para sa anumang mahalaga, alamin sa operator."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "post_office": "post office",
+  "post_box": "buson",
+  "parcel_locker": "parcel locker"
+ },
+ "filters": {
+  "office": "🏤 Mga opisina",
+  "box": "📮 Mga buson",
+  "locker": "📦 Mga locker"
+ }
+}

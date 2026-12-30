@@ -1,0 +1,57 @@
+{
+ "tagline": "postkontorer, postkasser og pakkeautomater",
+ "singular": "Postpunkt",
+ "fields": {
+  "amenity": "Type",
+  "brand": "Merke",
+  "operator": "Operatør",
+  "opening_hours": "Åpningstider",
+  "collection_times": "Tømmetider",
+  "phone": "Telefon",
+  "wheelchair": "Rullestoltilgang"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "closed": "⛔ Stengt eller ødelagt",
+  "gone": "❓ Borte"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg sende eller hente?",
+  "lead": "Postkontorer, postkasser og pakkeautomater i Romania, ifølge OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Etter type",
+    "Filtrer postkontorer, postkasser eller pakkeautomater hver for seg (én type om gangen)."
+   ],
+   [
+    "⛔",
+    "Ødelagt pakkeautomat?",
+    "Meld fra med ett trykk om at et punkt er stengt, ødelagt eller borte."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg spore en pakke?",
+    "Nei. Bruk transportørens nettsted eller app."
+   ],
+   [
+    "Kan man stole på åpningstidene?",
+    "Ikke nødvendigvis. Er det viktig, sjekk med operatøren."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "post_office": "postkontor",
+  "post_box": "postkasse",
+  "parcel_locker": "pakkeautomat"
+ },
+ "filters": {
+  "office": "🏤 Postkontorer",
+  "box": "📮 Postkasser",
+  "locker": "📦 Pakkeautomater"
+ }
+}
