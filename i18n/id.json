@@ -1,0 +1,57 @@
+{
+ "tagline": "kantor pos, kotak surat, dan loker paket",
+ "singular": "Titik pos",
+ "fields": {
+  "amenity": "Jenis",
+  "brand": "Merek",
+  "operator": "Operator",
+  "opening_hours": "Jam buka",
+  "collection_times": "Jam pengambilan",
+  "phone": "Telepon",
+  "wheelchair": "Akses kursi roda"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "closed": "⛔ Tutup atau rusak",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana mengirim atau mengambil?",
+  "lead": "Kantor pos, kotak surat, dan loker paket di Rumania, menurut OpenStreetMap.",
+  "cards": [
+   [
+    "📦",
+    "Menurut jenis",
+    "Saring kantor, kotak surat, atau loker secara terpisah (satu jenis setiap kali)."
+   ],
+   [
+    "⛔",
+    "Loker rusak?",
+    "Laporkan dengan satu ketukan bahwa suatu titik tutup, rusak, atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Bisakah melacak paket?",
+    "Tidak. Gunakan situs atau aplikasi kurir."
+   ],
+   [
+    "Apakah jam bukanya bisa dipercaya?",
+    "Belum tentu. Untuk hal penting, pastikan ke operatornya."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "post_office": "kantor pos",
+  "post_box": "kotak surat",
+  "parcel_locker": "loker paket"
+ },
+ "filters": {
+  "office": "🏤 Kantor",
+  "box": "📮 Kotak surat",
+  "locker": "📦 Loker"
+ }
+}
